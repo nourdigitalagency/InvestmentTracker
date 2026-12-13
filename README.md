@@ -1,2 +1,0 @@
-# InvestmentTracker
-index.html
